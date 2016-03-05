@@ -21,7 +21,7 @@ In the first 3dView, use "CTRL + Left Click" on your object to add your light. Y
 
 **"ALT + Mouse move"** : Range of the light from your model
 
-**"Left Shift + Mouse move"** : Energy of the light
+**"E"** : Energy of the light
 
 **"N"** : Alternate the angle from the view to the normal (try on a plane object to see the difference)
 
