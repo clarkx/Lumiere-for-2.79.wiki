@@ -38,7 +38,9 @@ You are in interactive mode. In the **Lumiere** add-on panel, you will see a new
 
 To exit from the interactive mode, use **"Right Click"** or **"Escape"**. 
 
-#### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png)
+#### Interactive mode :
+
+Use this icon ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) to select your light and control it in the interactive window mode. 
 
 **"Left mouse button"** : Align the light with the reflection or the normal of the target object (see **"N"** option).
 
