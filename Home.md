@@ -1,23 +1,47 @@
-# Lumiere
+# **Lumiere**
 
-## Interactive Lightning add-on for Blender 
+## Interactive Lighting add-on for Blender cycles.
 (Preview : https://www.youtube.com/watch?v=ZF3Xf5lxZOk&list=PLG2jIUa3pBt5XRYJjSi6UA5PWUitH2Rud)
 ****
-Control and positioned your light with the mouse directly on your model. Adjust the energy and scale interactively.
+Position your light based on its reflection directly on your model interactively.
+All the nodes will be created automatically, and all the options will be at your disposal in the UI panel.
 
-Use blender lamp, panel light, HDRI, background sky. 
+**Lumiere** can manage :
+- Point light
+- Sun
+- Spot light
+- Area light
+- Panel / Softbox (mesh light)
 
-Add gradient texture to mimic professional light panel, soft box or use real HDRI.
+> For all this lights, the contribution of the **projector** will give you the ability to project a texture, diffuse or smooth your light to mimic a real softbox or obtain a particular reflection.
 
-### Create a new light :
-Select the type of your light. Click on "Add Light". 
+But **Lumiere** can also manage :
+- Sky background
+- Environment background (HDRI).
 
-In the first 3dView, use "CTRL + Left Click" on your object to add your light. You are in interactive mode. To release the light use "Right Click" or "Escape". The light will be automatically parented to your object.
+> Like for the lights, the background environments can be control and manage interactively using the reflection.
+
+### Create a new light : 
+
+From the list in the upper part, select the type of your light, then, click on **"New"**.
+
+![List of the lights](https://cloud.githubusercontent.com/assets/10100090/23961786/52057472-09ac-11e7-924d-b59b9aaaa2e9.png)
+ 
+
+> The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use **Lumiere**.
+
+In your interactive window, use **"CTRL + Left Click"** on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.
+
+You are in interactive mode. In the **Lumiere** add-on panel, you will see a new box with some standard informations :
+
+![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
+
+To exit from the interactive mode, use **"Right Click"** or **"Escape"**. 
 
 #### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png)
 
 **"Left mouse button"** : Align the light with the refection or the normal of the target object (see **"N"** option).
-![interactive mode](https://cloud.githubusercontent.com/assets/10100090/12848961/2846ade0-cc1d-11e5-9f37-ee2158d678ae.gif)
+![Interactive mode](https://cloud.githubusercontent.com/assets/10100090/23964942/967d958a-09b6-11e7-9f23-82b6d18f5be0.gif)
 
 **"ALT + Mouse move"** : Range of the light from your model
 
