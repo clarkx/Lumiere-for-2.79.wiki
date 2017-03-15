@@ -40,18 +40,27 @@ To exit from the interactive mode, use **"Right Click"** or **"Escape"**.
 
 #### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png)
 
-**"Left mouse button"** : Align the light with the refection or the normal of the target object (see **"N"** option).
+**"Left mouse button"** : Align the light with the reflection or the normal of the target object (see **"N"** option).
+
 ![Interactive mode](https://cloud.githubusercontent.com/assets/10100090/23964942/967d958a-09b6-11e7-9f23-82b6d18f5be0.gif)
 
-**"ALT + Mouse move"** : Range of the light from your model
+In the interactive window, you can use some modal options using this keys (can be change in the preferences) :
 
-**"E"** : Energy of the light
+**"CTRL + LMB"** : Create a new light.
 
-**"N"** : Alternate the angle from the view to the normal (try on a plane object to see the difference)
+**"ALT + Mouse move"** : Range of the light from your model.
 
-**"F"** : Alternate the falloff types : *Quadratic*, *Linear*, *Constant*
+**"E"** : Energy of the light.
 
-**"R"** : Rotate the light on the Z axis
+**"N"** : Alternate the compute angle from the **View** to the **Normal** of a face of the object(try on a plane object to see the difference).
+
+**"F"** : Alternate the falloff types (*Quadratic*, *Linear*, *Constant*)
+
+**"R"** : Rotate the light on the **Z** axis
+
+**"RR"** : Rotate the light on the **Y** axis
+
+**"RRR"** : Rotate the light on the **X** axis
 
 **"G"** : Grab the light and orbit around the target point :
 ![grab](https://cloud.githubusercontent.com/assets/10100090/12847098/44bc2d3a-cc11-11e5-90bc-1ebc247e200c.gif)
