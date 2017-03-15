@@ -32,11 +32,11 @@ From the list in the upper part, select the type of your light, then, click on *
 
 In your interactive window, use **"CTRL + Left Click"** on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.
 
-You are in interactive mode. In the **Lumiere** add-on panel, you will see a new box with some standard informations :
+You are now in interactive mode. To exit from the interactive mode, use **"Right Click"** or **"Escape"**. 
+
+In the **Lumiere** add-on panel, you will see a new box with some standard informations :
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
-
-To exit from the interactive mode, use **"Right Click"** or **"Escape"**. 
 
 #### Interactive mode :
 
@@ -68,14 +68,19 @@ In the interactive window, you can use some modal options using this keys (can b
 
 #### Ghost mode : 
 
-Use this icon to show only this light : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg). The others lights will be hidden, there icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
+Click on this icon to show only this light : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg). The others lights will be hidden, their icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
 
+Click again to make them all visible.
 
 ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966741/ce9105aa-09bc-11e7-99bd-6fce5ce1b8c7.gif)
 
-#### Hide light :![not_hid_lamp](https://cloud.githubusercontent.com/assets/10100090/12848322/6eac6332-cc19-11e5-825f-ffd3aa9d7f91.png) // ![hid_lamp](https://cloud.githubusercontent.com/assets/10100090/12848324/7086b270-cc19-11e5-8659-a52ad24deb26.png)
-Hide/Unhide the selected lamp
-![hid_light](https://cloud.githubusercontent.com/assets/10100090/12847118/6085d304-cc11-11e5-8006-fd375703e53f.gif)
+#### Hide light :
+
+Click on this icon to hide a light : ![visible light](https://cloud.githubusercontent.com/assets/10100090/23972455/12fd414e-09d2-11e7-93de-89800f0564fb.jpg)
+
+The icon will change : ![hide light](https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg)
+
+Click again on it to make the light visible.
 
 #### Target :
 Allow you to control the light only with this object
