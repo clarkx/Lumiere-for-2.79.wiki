@@ -50,7 +50,7 @@ In the interactive window, you can use some modal options using this keys (can b
 
 **"CTRL + LMB"** : Create a new light.
 
-**"ALT + Mouse move"** : Range of the light from your model.
+**"ALT + Mouse move"** : Range of the light from the targeted object.
 
 **"E"** : Energy of the light.
 
@@ -65,11 +65,13 @@ In the interactive window, you can use some modal options using this keys (can b
 **"RRR"** : Rotate the light on the **X** axis
 
 **"G"** : Grab the light and orbit around the target point :
-![grab](https://cloud.githubusercontent.com/assets/10100090/12847098/44bc2d3a-cc11-11e5-90bc-1ebc247e200c.gif)
 
-#### Ghost mode : ![hid_all_but_this_one](https://cloud.githubusercontent.com/assets/10100090/12847858/8a4e8230-cc16-11e5-9ae5-dcff99322653.png)
-Hide all the light save this one.
-![hid_all_but_the_light](https://cloud.githubusercontent.com/assets/10100090/12847114/5cfc1b4e-cc11-11e5-8a91-963edd456cd8.gif)
+#### Ghost mode : 
+
+Use this icon to show only this light : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg). The others lights will be hidden, there icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
+
+
+![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966741/ce9105aa-09bc-11e7-99bd-6fce5ce1b8c7.gif)
 
 #### Hide light :![not_hid_lamp](https://cloud.githubusercontent.com/assets/10100090/12848322/6eac6332-cc19-11e5-825f-ffd3aa9d7f91.png) // ![hid_lamp](https://cloud.githubusercontent.com/assets/10100090/12848324/7086b270-cc19-11e5-8659-a52ad24deb26.png)
 Hide/Unhide the selected lamp
