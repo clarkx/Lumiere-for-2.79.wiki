@@ -90,8 +90,11 @@ Click on this icon to hide the light from the scene. The icon will change : ![hi
 Click again on it to make the light visible.
 
 
-#### Remove light : 
+#### Remove light : ![Remove light](https://cloud.githubusercontent.com/assets/10100090/24017250/8203f85e-0a8f-11e7-9e6d-e6b482e0913c.jpg)
 
+This icon will appear only on the selected light. It will help you to remove quickly a light from the scene. You can do it using **"X"** or **"Delete"** but it can be painful because a light will be constructed with at least 2 objects : The **light** and an **empty**. But if you add a projector, you can have 4 objects : The **light** and an **empty**, the **back projector** and the **front projector**.
+
+![Light construction](https://cloud.githubusercontent.com/assets/10100090/24018761/8b9280d8-0a95-11e7-8a6b-5a381d6b6e46.gif)
 
 
 #### Target :
