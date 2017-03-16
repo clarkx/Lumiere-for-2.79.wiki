@@ -38,9 +38,9 @@ In the **Lumiere** add-on panel, you will see a new box with some standard infor
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
 
-#### Interactive mode :
+#### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
 
-Use this icon ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) to select your light and control it in the interactive window mode. 
+Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window. 
 
 **"Left mouse button"** : Align the light with the reflection or the normal of the target object (see **"N"** option).
 
@@ -66,21 +66,33 @@ In the interactive window, you can use some modal options using this keys (can b
 
 **"G"** : Grab the light and orbit around the target point :
 
-#### Ghost mode : 
+Grid mode :
 
-Click on this icon to show only this light : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg). The others lights will be hidden, their icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
+**"↑"** : Add a row 
+
+**"↓"** : Remove  arow
+
+**"→"** : Add a column
+
+**"←"** : Remove a column
+
+#### Ghost mode : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg)
+
+Click on this icon to show only this light. The others lights will be hidden, their icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
 
 Click again to make them all visible.
 
 ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966741/ce9105aa-09bc-11e7-99bd-6fce5ce1b8c7.gif)
 
-#### Hide light :
+#### Hide light : ![visible light](https://cloud.githubusercontent.com/assets/10100090/23972455/12fd414e-09d2-11e7-93de-89800f0564fb.jpg)
 
-Click on this icon to hide a light : ![visible light](https://cloud.githubusercontent.com/assets/10100090/23972455/12fd414e-09d2-11e7-93de-89800f0564fb.jpg)
-
-The icon will change : ![hide light](https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg)
-
+Click on this icon to hide the light from the scene. The icon will change : ![hide light](https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg)
 Click again on it to make the light visible.
+
+
+#### Remove light : 
+
+
 
 #### Target :
 Allow you to control the light only with this object
