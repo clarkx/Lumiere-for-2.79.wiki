@@ -188,3 +188,30 @@ Add color-stops to create a range of colors which will be used in the gradient.
 #### Random : 0 --> inf
 When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
 
+![Random example](https://cloud.githubusercontent.com/assets/10100090/24062529/3f64edf0-0b5c-11e7-8189-af25b18f2e94.gif)
+
+### Texture : 
+
+![Material texture](https://cloud.githubusercontent.com/assets/10100090/24063924/1211f2b6-0b62-11e7-9f13-76afdca0a3ef.jpg)
+
+#### Texture filename : Open a texture using the folder icon
+Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.
+
+#### Texture options : Extend the image texture options 
+
+> **Brightness** : Increase the overall brightness of the image. 
+>
+> **Contrast** : Make brighter pixels brighter, but keeping the darker pixels dark.
+>
+> **Gamma** : Apply an exponential brightness factor to the image.
+>
+> **Hue** : Specifies the hue rotation of the image from 0 to 1.
+>
+> **Saturation** : A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 
+increases saturation.
+>
+> **Value** : Value is the overall brightness of the image. Increasing values shift an image darker/lighter.
+>
+> **Repeat U** : Repeat the texture on U.
+>
+> **Repeat V** : Repeat the texture on V.
