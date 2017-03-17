@@ -97,10 +97,12 @@ This icon will appear only on the selected light. It will help you to remove qui
 ![Light construction](https://cloud.githubusercontent.com/assets/10100090/24018761/8b9280d8-0a95-11e7-8a6b-5a381d6b6e46.gif)
 
 
+***
 
-## Lights parameters:
 
-### Options :
+# Lights parameters:
+
+## Options :
 
 The blender lamps options and the panel (mesh light) have some differences : 
 
@@ -140,3 +142,49 @@ This is only for the blender lights.
 #### Diffuse : Enable // Disable lights to diffuse light
 
 #### Specular : Enable // Disable lights to be seen in reflection
+
+## Material :
+
+### Color : 
+
+![Material color](https://cloud.githubusercontent.com/assets/10100090/24057607/3679b108-0b48-11e7-8589-8a727a933847.jpg)
+
+#### Color icon : Click on the icon to change the base color emitted by the light
+This is the same as the little color icon on the upper right off the box parameter.
+
+#### Reflector : Change the light to a reflector (no emission) 
+This is only for the panel lights. 
+
+This is use in photography for bouncing light in shadow areas. When black, can be use to block light.
+
+### Gradient : 
+
+![Material gradient](https://cloud.githubusercontent.com/assets/10100090/24057967/acf28624-0b49-11e7-823b-7393d290781b.jpg)
+
+#### Gradient type : Apply different shapes of texture gradient
+- NONE : Use the left color-stop or if the gradient is only used for random.
+- LINEAR : Gradient apply from left to right.
+- QUADRATIC : Gradient apply following the shape of the object.
+- EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.
+- DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.
+- SPHERICAL : Gradient apply in a spherical shape.
+- QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.
+- RADIAL : Gradient apply in a radial shape (360°) counterclockwise.
+
+#### Repeat gradient : - inf --> + inf
+Repeat the texture gradient. 
+
+#### Color ramp widget : Apply a range of colors based on color-stops
+Add color-stops to create a range of colors which will be used in the gradient.
+
+> **Color Mode** : Selection of the color space used for interpolation.
+>
+> **RGB** : Blends color by mixing each color channel and combining.
+>
+>  **HSV/HSL** : Blends colors by first converting to HSV or HSL, mixing, then combining again
+>
+> This has the advantage of maintaining saturation between different hues, where RGB would de-saturate, this allows for a > richer gradient.
+
+#### Random : 0 --> inf
+When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
+
