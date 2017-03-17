@@ -136,3 +136,7 @@ This is especially useful on large objects that emit little light compared to ot
 
 #### Shadows : Enable // Disable lamps to cast shadow
 This is only for the blender lights. 
+
+#### Diffuse : Enable // Disable lights to diffuse light
+
+#### Specular : Enable // Disable lights to be seen in reflection
