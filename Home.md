@@ -117,7 +117,7 @@ Smooth the edges of the projector / softbox.
 - 0 = Square
 - 1 = Round
 
-#### Segments : 0 -> Inf
+#### Segments : 0 --> Inf
 Number of segments for round edges of the panel.
 
 #### Target : Object in the visible layer the light will always target
@@ -128,5 +128,11 @@ This is useful if you have many objects which can obstruct your view. For exampl
 - Linear   : distance to the light have a slower decrease in intensity.
 - Constant : distance to the light have no influence on its intensity.
 
-#### Smooth : 0.0 corresponds to no smoothing; higher values smooth more.
+#### Smooth : 0.0 --> no smoothing // higher values smooth more.
 Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. 
+
+#### MIS : Multiple Important Sample
+This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the **MIS** is enable on the two lights.
+
+#### Shadows : Enable // Disable lamps to cast shadow
+This is only for the blender lights. 
