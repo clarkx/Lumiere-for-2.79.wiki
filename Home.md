@@ -106,7 +106,9 @@ This icon will appear only on the selected light. It will help you to remove qui
 
 The blender lamps options and the panel (mesh light) have some differences : 
 
-![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg)   ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
+| Blender lights | Mesh ligh |
+|----------------|-----------|
+|![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg) |  ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
 
 #### Reflection : View / Normal
 
@@ -199,19 +201,42 @@ Use an image texture to emit light, think about a TV screen. Can be useful with 
 
 #### Texture options : Extend the image texture options 
 
-> **Brightness** : Increase the overall brightness of the image. 
->
-> **Contrast** : Make brighter pixels brighter, but keeping the darker pixels dark.
->
-> **Gamma** : Apply an exponential brightness factor to the image.
->
-> **Hue** : Specifies the hue rotation of the image from 0 to 1.
->
-> **Saturation** : A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 
-increases saturation.
->
-> **Value** : Value is the overall brightness of the image. Increasing values shift an image darker/lighter.
->
-> **Repeat U** : Repeat the texture on U.
->
-> **Repeat V** : Repeat the texture on V.
+<dl>
+  <dt>Brightness :</dt>
+  <dd>Increase the overall brightness of the image.</dt> 
+  <dt>Contrast :</dt> 
+  <dd>Make brighter pixels brighter, but keeping the darker pixels dark.</dt> 
+  <dt>Gamma :</dt>
+  <dd>Apply an exponential brightness factor to the image.</dt> 
+  <dt>Hue :</dt>
+  <dd>Specifies the hue rotation of the image from 0 to 1.</dt>
+  <dt>Saturation :</dt>
+  <dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dt>
+  <dt>Value :</dt>
+  <dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dt>
+  <dt>Repeat U* :</dt>
+  <dd>Repeat the texture on U.</dt>
+  <dt>Repeat V :</dt>
+  <dd>Repeat the texture on V.</dt>
+</dl>
+
+#### Use random : Extend and apply the random options
+When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
+<dl>
+  <dt>Add</dt>
+  <dd>adding blue to blue keeps it blue, but adding blue to red makes purple. White already has a full amount of blue, so it stays white. Use this to shift a color of an image. Adding a blue tinge makes the image feel colder.</dd>
+  <dt>Subtract</dt>
+  <dd>Taking Blue away from white leaves Red and Green, which combined make Yellow. Taking Blue away from Purple leaves Red. Use this to desaturate an image. Taking away yellow makes an image bluer and more depressing.</dd>
+  <dt>Multiply</dt>
+  <dd>Black (0.00) times anything leaves black. Anything times White (1.00) is itself. Use this to mask out garbage, or to colorize a black-and-white image.</dd>
+  <dt>Hue</dt>
+  <dd>Shows you how much of a color is in an image, ignoring all colors except what is selected: makes a monochrome picture (style &#8216;Black &amp; Hue&#8217;).</dd>
+  <dt>Mix</dt>
+  <dd>Combines the two images, averaging the two.</dd>
+  <dt>Lighten</dt>
+  <dd>Like bleach makes your whites whiter. Use with a mask to lighten up a little.</dd>
+  <dt>Difference</dt>
+  <dd>Kinda cute in that it takes out a color. The color needed to turn Yellow into White is Blue. Use this to compare two very similar images to see what had been done to one to make it the other; sorta like a change log for images. You can use this to see a watermark (see <a class="reference internal" href="#watermark-images">Watermark images</a>) you have placed in an image for theft detection.</dd>
+  <dt>Darken</dt>
+  <dd>with the colors set here, is like looking at the world through rose-colored glasses.</dd>
+</dl>
