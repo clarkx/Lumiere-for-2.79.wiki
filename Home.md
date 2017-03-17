@@ -97,89 +97,36 @@ This icon will appear only on the selected light. It will help you to remove qui
 ![Light construction](https://cloud.githubusercontent.com/assets/10100090/24018761/8b9280d8-0a95-11e7-8a6b-5a381d6b6e46.gif)
 
 
-#### Target :
-Allow you to control the light only with this object
-![target](https://cloud.githubusercontent.com/assets/10100090/12847216/f8b8708c-cc11-11e5-9eef-ffd09ea77705.gif)
 
-#### Light settings :
-**MIS** : Multiple Importance Sampling - Reduce noise
+## Lights parameters:
 
-**Shadows** : Only for lamp - cast shadows or not
+### Options :
 
-**Diff** : Diffuse reflection rays
+The blender lamps options and the panel (mesh light) have some differences : 
 
-**Spec** : Specular reflection rays
+![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg)   ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
 
-![surface_settings](https://cloud.githubusercontent.com/assets/10100090/12847186/c49a66de-cc11-11e5-91cf-935706d09447.gif)
+#### Reflection : View / Normal
 
-#### Light Falloff :
-Use the **Quadratic**, **Linear** or **Constant** falloff
-![falloff](https://cloud.githubusercontent.com/assets/10100090/12847374/244c7850-cc13-11e5-80d7-6cb41a01c6cb.gif)
+Compute the light position from the angle view or the normal of the object.
+- View   : The light will be positioned from the angle of the screen 3dView and the target face of the object.
+- Normal : The light will be positioned in parralel to the normal of the face of the targeted object.
 
-#### Smooth :
-Soften the light falloff 
-![smooth_falloff](https://cloud.githubusercontent.com/assets/10100090/12847369/1987651a-cc13-11e5-851f-df5671225fcc.gif)
+#### Roundness : 0 -> 1
+Smooth the edges of the projector / softbox.
+- 0 = Square
+- 1 = Round
 
-### Controls :
->By default :
-> - the light will be place at 0,5 blender unit from your object
-> - the angle of the light is compute by using the view3D
+#### Segments : 0 -> Inf
+Number of segments for round edges of the panel.
 
-#### Blender lamps : 
-> (**"HEMI"** is not supported)
+#### Target : Object in the visible layer the light will always target
+This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.
 
-"Point", "Sun": **"S"** to change the softness of the shadow 
+#### Falloff : Define how light intensity decreases over distance
+- Quadratic: leave strength unmodified if smooth is 0.0 and corresponds to reality.
+- Linear   : distance to the light have a slower decrease in intensity.
+- Constant : distance to the light have no influence on its intensity.
 
-"Spot" : **"S"** to change the softness of the shadow // **"Z"** : Change the spot blend // **"X"** : Change the spot size
-![spot_lamp](https://cloud.githubusercontent.com/assets/10100090/12847150/8661f8e6-cc11-11e5-958c-c747f5d324f5.gif)
-
-"Area" : **"S"** to scale the light on the XY axis // **"X"** : scale the light on the X axis // **"Z"** : scale on the Y axis
-![area_lamp](https://cloud.githubusercontent.com/assets/10100090/12847078/2cadd996-cc11-11e5-80ae-f95a36ada200.gif)
-
-"Sky" : **"S"** to change the softness of the shadow // The view angle will automatically change the light color
-![sky](https://cloud.githubusercontent.com/assets/10100090/12847125/641cd83c-cc11-11e5-812f-d49277f14798.gif)
-
-#### Panel light :
-
-**"Z"** : scale on the Y axis
-
-**"S"** : scale the light on the XY axis
-
-**"X"** : scale the light on the X axis
-
-**"Page UP"** : Add a side to the shape
-![add_shape](https://cloud.githubusercontent.com/assets/10100090/12847072/2737a776-cc11-11e5-96d8-88ce0a79b26a.gif)
-
-**"Page DOWN"** : Delete a side to the shape
-![less_shape](https://cloud.githubusercontent.com/assets/10100090/12847121/62a2165c-cc11-11e5-981b-cc73516eb048.gif)
-
-#### Gradient :
-
-**"+"** : Add a color stop to the coloramp
-
-**"-"** : Delete a color stop to the coloramp
-
-Gradient Types: 
-![gradient_types](https://cloud.githubusercontent.com/assets/10100090/12847101/48792b12-cc11-11e5-9a0d-07988464fead.gif)
-
-Interpolation : Change the blending of the colors
-![gradient_interpolation](https://cloud.githubusercontent.com/assets/10100090/12847100/46aabd8c-cc11-11e5-8fb7-e5e69574c3e5.gif)
-
-#### Texture :
-Add a diffuse color texture to your light (only panel light)
-![hdri_texture](https://cloud.githubusercontent.com/assets/10100090/12847112/598f4da0-cc11-11e5-851d-d34c13d54da7.gif)
-
-#### Gid shape :
-
-**"Z"** : scale the row on the Y axis
-
-**"S"** : scale the light on the XY axis
-
-**"X"** : scale the column on the X axis
-
-**"SHIFT + Z"** : scale the gap between the rows on the Y axis // **"SHIFT + X"** : scale the gap between the columns on the X axis
-
-**"UP Arrow"** : Add a row to the grid // **"DOWN Arrow"** : Delete a row to the grid
-
-**"RIGHT Arrow"** : Add a column to the grid // **"LEFT Arrow"** : Delete a column to the grid
-![grid](https://cloud.githubusercontent.com/assets/10100090/12847103/4c457ae8-cc11-11e5-8b02-e4e514f9a57f.gif)
+#### Smooth : 0.0 corresponds to no smoothing; higher values smooth more.
+Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. 
