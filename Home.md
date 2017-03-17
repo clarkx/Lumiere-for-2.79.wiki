@@ -223,20 +223,6 @@ Use an image texture to emit light, think about a TV screen. Can be useful with 
 #### Use random : Extend and apply the random options
 When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
 <dl>
-  <dt>Add</dt>
-  <dd>adding blue to blue keeps it blue, but adding blue to red makes purple. White already has a full amount of blue, so it stays white. Use this to shift a color of an image. Adding a blue tinge makes the image feel colder.</dd>
-  <dt>Subtract</dt>
-  <dd>Taking Blue away from white leaves Red and Green, which combined make Yellow. Taking Blue away from Purple leaves Red. Use this to desaturate an image. Taking away yellow makes an image bluer and more depressing.</dd>
-  <dt>Multiply</dt>
-  <dd>Black (0.00) times anything leaves black. Anything times White (1.00) is itself. Use this to mask out garbage, or to colorize a black-and-white image.</dd>
-  <dt>Hue</dt>
-  <dd>Shows you how much of a color is in an image, ignoring all colors except what is selected: makes a monochrome picture (style &#8216;Black &amp; Hue&#8217;).</dd>
-  <dt>Mix</dt>
-  <dd>Combines the two images, averaging the two.</dd>
-  <dt>Lighten</dt>
-  <dd>Like bleach makes your whites whiter. Use with a mask to lighten up a little.</dd>
-  <dt>Difference</dt>
-  <dd>Kinda cute in that it takes out a color. The color needed to turn Yellow into White is Blue. Use this to compare two very similar images to see what had been done to one to make it the other; sorta like a change log for images. You can use this to see a watermark (see <a class="reference internal" href="#watermark-images">Watermark images</a>) you have placed in an image for theft detection.</dd>
-  <dt>Darken</dt>
-  <dd>with the colors set here, is like looking at the world through rose-colored glasses.</dd>
-</dl>
+  <dt>blending modes</dt>
+  <dd>Methods for blending two colors together</dd>
+  <dd><p class="last">See <a class="reference external" href="https://docs.gimp.org/en/gimp-concepts-layer-modes.html">Blend Modes</a> on GIMP docs for more informations.</p></dd>
