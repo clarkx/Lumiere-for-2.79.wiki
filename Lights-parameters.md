@@ -1,5 +1,3 @@
-
-
 # Lights parameters:
 
 ## Options :
