@@ -38,10 +38,7 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 </dl>
 
 
-
-
-
 ### Texture :
-> Example of a bluish panel light using a black and white texture that will be projected
+> Example of a bluish panel light using a black and white seamless tiling texture that will be projected
 
 ![Projector material texture](https://cloud.githubusercontent.com/assets/10100090/24076462/9e9fecea-0c31-11e7-99b8-69c5ce23cbde.jpg)![Projector texture exemple](https://cloud.githubusercontent.com/assets/10100090/24076550/bf82f4b4-0c33-11e7-9f39-2fa784f15346.jpg)
