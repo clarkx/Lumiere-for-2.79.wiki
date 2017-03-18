@@ -3,4 +3,12 @@ In the light items list, make sure to select the projector :
 
 ![Light items](https://cloud.githubusercontent.com/assets/10100090/24074762/53b7c242-0c0f-11e7-9310-9c12fde71d9a.gif)
 
-## Options :
+## Definition: 
+What's a <strong>projector</strong> in <strong>Lumiere</strong> ?
+A <strong>projector</strong> can diffuse the light (like softbox), transform a light (like light filter), enclose a light (like pinpoint) or project a texture (like a projector).
+The <strong>projector</strong> can be convenient by default in your reflection where it can give a nice softbox form:
+
+![projector render versus wireframe](https://cloud.githubusercontent.com/assets/10100090/24074908/3884af78-0c12-11e7-8d63-1e3e2e4211b4.jpg)
+
+
+## Options : 
