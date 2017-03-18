@@ -25,7 +25,7 @@
 <li>Area light</li>
 <li>Panel / Softbox (mesh light)</li>
 </ul>
-<dd>For all this lights, the contribution of the <strong>projector</strong> will give you the ability to project a texture, diffuse or smooth your light to mimic a real softbox or obtain a particular reflection.</dd>
+<dd>For all this lights, the contribution of the <strong>projector</strong> will gives you the ability to project a texture, diffuse or smooth your light to mimic a real softbox or obtain a particular reflection.</dd>
 
 <dt>But <b>Lumiere</b> can also manage :</dt>
 <ul>
