@@ -8,12 +8,13 @@
 - Click on the "RAW" button to see the script in your web browser,
 - Right Click "Save as...", to save the script with the ".py" extension on your computer (ie: "Lumiere_beta.py")
 - In the blender preferences, click on the "Add-ons" tab then on "Install from file..." to open the file browser,
-- Select the file you just have save "Lumiere_beta.py" to finish the installation.
+- Select the file you just have saved "Lumiere_beta.py" to finish the installation.
+- Enable the add-on in the preferences
 - A new tab "Lumiere" should appear.
 ****
 
-Position your light based on its reflection directly on your model interactively.
-All the nodes will be created automatically, and all the options will be at your disposal in the UI panel.
+## What is Lumiere.
+<strong>Lumiere</strong> is an interactive lighting setup. But at the contrary as over add-on, <strong>Lumiere</strong> will position your light based on its reflection on your model. The interactive part mean that you will not have to deal with the nodes, they will be created automatically, and all the options will be at your disposal in the UI panel.
 <dl>
 <dt><b>Lumiere</b> can manage :</dt>
 <ul>
