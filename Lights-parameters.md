@@ -109,9 +109,9 @@ Because it's all about the details. For product photography, if a very harsh rim
 
 <dl>
 <dt>Texture filename : Open a texture using the folder icon</dt>
-<dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dt>
+<dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dd>
 <dt>Texture options :</dt>
-<dd>Extend the image texture options.</dt> 
+<dd>Extend the image texture options.</dd> 
 </dl>
 
 
@@ -146,3 +146,25 @@ Because it's all about the details. For product photography, if a very harsh rim
 </dl>
 
 ## Transforms:
+
+| Blender lights | Mesh ligh |
+|----------------|-----------|
+|![Lamp transform options](https://cloud.githubusercontent.com/assets/10100090/24074231/dbc3d0f0-0c04-11e7-9aa0-f89b21e68094.jpg) |  ![Mesh transform options](https://cloud.githubusercontent.com/assets/10100090/24074215/6feb1b22-0c04-11e7-8cd1-8e21392929ac.jpg)
+
+<dl>
+<dt>Keep ratio : Only for the mesh lights</dt>
+<ul>
+<li><strong>With range</strong> : This will keep the aspect / scale of the reflection on your object, i.e., when you will take away your light from the target, the reflection will not shrink if <strong>keep ratio</strong> is on, for that, your light will be scale accordingly to the distant from the targeted object.</li>
+<li><strong>With scale</strong> : This will keep the same amount of light / energy emitted by the light, i.e., when you decrease the size of your light, the scene will not darken, the strength of the light will be adjusted accordingly to the size of your light.</li>
+</ul>
+<dt>Change to :</dt>
+<dd>Allow you to change your light to another one from the list (no environment or sky light).</dd> 
+<dt>Range :</dt>
+<dd>Increase or decrease the distant of your light from the targeted object.</dd> 
+<dt>Row :</dt>
+<dd>Toggle a grid of light by adding a row.</dd> 
+<dt>Col :</dt>
+<dd>Toggle a grid of light by adding a column.</dd> 
+<dt>Gap :</dt>
+<dd>If a grid of light exist, will increase or decrease the gap between the rows or the columns.</dd> 
+</dl>
