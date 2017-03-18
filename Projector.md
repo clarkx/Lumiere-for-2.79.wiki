@@ -22,7 +22,7 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 <dt>Segments : 0 -> 100</dt>
 <dd>Number of segments to smooth the projector edges.</dd> 
 <dt>Diff : Enable // Disable diffuse transmission</dt>
-<dd>By default, the diffuse on the <strong>projector</strong> is turn off. This is because it is using a translucent shader, which is a diffuse transmission. Turning on the diffuse will add more noise because of the light being diffuse, like a real softbox. Use it for more realistic in a final render.</dd> 
+<dd>By default, the diffuse on the <strong>projector</strong> is turn off. This is because it is using a translucent shader, which is a diffuse transmission. Turning on the diffuse will add more noise because of the light being diffuse, like a real softbox. Use it for more realistic final render.</dd> 
 <dt>Spec : Enable // Disable lights to be seen in reflection</dt>
 
 ## Materials : 
