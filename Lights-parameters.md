@@ -7,49 +7,44 @@ The blender lamps options and the panel (mesh light) have some differences :
 | Blender lights | Mesh ligh |
 |----------------|-----------|
 |![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg) |  ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
+
 <dl>
-  <dt>Reflection : View / Normal</dt>
-    <dd>Compute the light position from the angle view or the normal of the object.</dt> 
-      <ul>
-        <li>View   : The light will be positioned from the angle of the screen 3dView and the target face of the object.</li>
-        <li>Normal : The light will be positioned in parralel to the normal of the face of the targeted object.</li>
-      </ul>
+<dt>Reflection : View / Normal</dt>
+<dd>Compute the light position from the angle view or the normal of the object.</dd> 
+<ul>
+<li><strong>View</strong>   : The light will be positioned from the angle of the screen 3dView and the target face of the object.</li>
+<li><strong>Normal</strong> : The light will be positioned in parralel to the normal of the face of the targeted object.</li>
+</ul>
 
-  <dt>Roundness : 0 -> 1</dt>
-    <dd>Smooth the edges of the projector / softbox.</dt> 
-      <ul>
-        <li>0 = Square</li>
-        <li>1 = Round</li>
-      </ul>
+<dt>Roundness : 0 -> 1</dt>
+<dd>Smooth the edges of the panel light.</dd> 
+<ul>
+<li><strong>0</strong> = Square</li>
+<li><strong>1</strong> = Round</li>
+</ul>
       
-  <dt>Segments : 0 --> Inf</dt>
-    <dd>Number of segments for round edges of the panel.</dt>       
+<dt>Segments : 0 --> Inf</dt>
+<dd>Number of segments for round edges of the panel light.</dd>       
 
-  <dt>Target : Object in the visible layer the light will always target</dt>
-    <dd>This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.</dt>  
+<dt>Target : Object in the visible layer the light will always target</dt>
+<dd>This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.</dd>
+ 
     
+<dt>Falloff : Define how light intensity decreases over distance</dt>
+<ul>
+<li><strong>Quadratic</strong>: leave strength unmodified if smooth is 0.0 and corresponds to reality.</li>
+<li><strong>Linear</strong>   : distance to the light have a slower decrease in intensity.</li>
+<li><strong>Constant</strong> : distance to the light have no influence on its intensity.</li>
+</ul>
+<dt>Smooth : 0.0 --> no smoothing // higher values smooth more.</dt>
+<dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise.</dd>    
 
-  <dt>Falloff : Define how light intensity decreases over distance</dt>
-      <ul>
-        <li>Quadratic: leave strength unmodified if smooth is 0.0 and corresponds to reality.</li>
-        <li>Linear   : distance to the light have a slower decrease in intensity.</li>
-        <li>Constant : distance to the light have no influence on its intensity.</li>
-      </ul>
-      
-  <dt>Smooth : 0.0 --> no smoothing // higher values smooth more.</dt>
-    <dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. </dt>     
-
-  <dt>MIS : Multiple Important Sample</dt>
-    <dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dt>  
-
-
-  <dt>Shadows : Enable // Disable lamps to cast shadow</dt>
-    <dd>This is only for the blender lights. </dt>   
-
-  <dt>Diffuse : Enable // Disable lights to diffuse light</dt>
-
-  <dt>Specular : Enable // Disable lights to be seen in reflection</dt>
-
+<dt>MIS : Multiple Important Sample</dt>
+<dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dt>  
+<dt>Shadows : Enable // Disable lamps to cast shadow</dt>
+<dd>This is only for the blender lights. </dt>   
+<dt>Diffuse : Enable // Disable lights to diffuse light</dt>
+<dt>Specular : Enable // Disable lights to be seen in reflection</dt>
 </dl>
 
 
@@ -63,14 +58,12 @@ Because it's all about the details. For product photography, if a very harsh rim
 
 ![Material color](https://cloud.githubusercontent.com/assets/10100090/24057607/3679b108-0b48-11e7-8589-8a727a933847.jpg)
 
-
 <dl>
-  <dt>Color icon : Click on the icon to change the base color emitted by the light</dt>
-    <dd>This is the same as the little color icon on the upper right off the box parameter.</dt> 
-
-  <dt>Reflector : Change the light to a reflector (no emission) </dt>
-    <dd>This is only for the panel lights. </dt>
-    <dd>This is use in photography for bouncing light in shadow areas. When black, can be use to block light.</dt>
+<dt>Color icon : Click on the icon to change the base color emitted by the light</dt>
+<dd>This is the same as the little color icon on the upper right off the box parameter.</dt> 
+<dt>Reflector : Change the light to a reflector (no emission) </dt>
+<dd>This is only for the panel lights. </dt>
+<dd>This is use in photography for bouncing light in shadow areas. When black, can be use to block light.</dt>
 </dl>
 
 
@@ -81,14 +74,14 @@ Because it's all about the details. For product photography, if a very harsh rim
 <dl>
 <dt>Gradient type : Apply different shapes of texture gradient</dt>
 <ul>
-	<li>NONE : Use the left color-stop or if the gradient is only used for random.</li>
-	<li>LINEAR : Gradient apply from left to right.</li>
-	<li>QUADRATIC : Gradient apply following the shape of the object.</li>
-	<li>EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.</li>
-	<li>DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.</li>
-	<li>SPHERICAL : Gradient apply in a spherical shape.</li>
-	<li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
-	<li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
+<li>NONE : Use the left color-stop or if the gradient is only used for random.</li>
+<li>LINEAR : Gradient apply from left to right.</li>
+<li>QUADRATIC : Gradient apply following the shape of the object.</li>
+<li>EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.</li>
+<li>DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.</li>
+<li>SPHERICAL : Gradient apply in a spherical shape.</li>
+<li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
+<li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
 </ul>
 
 
