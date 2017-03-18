@@ -9,9 +9,39 @@ A <strong>projector</strong> can diffuse the light (like softbox), transform a l
 
 In Blender, a <strong>projector</strong> is just a new mesh in front of your light or that will surround your light if closed. It will be link to your light and follow its position, rotation and scale. You can not control it. You control only the light it is link to. But you can transform it using many options.
 
-![projector render versus wireframe](https://cloud.githubusercontent.com/assets/10100090/24074908/3884af78-0c12-11e7-8d63-1e3e2e4211b4.jpg)
-
-
 ## Options : 
 ![Projector options](https://cloud.githubusercontent.com/assets/10100090/24076003/8844894c-0c27-11e7-9c73-c8a63d345118.jpg)
 
+<dl>
+<dt>Round : 0 -> 1</dt>
+<dd>Smooth the edges of the projector to change the shape from square to round.</dd> 
+<ul>
+<li><strong>0</strong> = Square</li>
+<li><strong>1</strong> = Round</li>
+</ul>
+<dt>Segments : 0 -> 100</dt>
+<dd>Number of segments to smooth the projector edges.</dd> 
+<dt>Diff : Enable // Disable diffuse transmission</dt>
+<dd>By default, the diffuse on the <strong>projector</strong> is turn off. This is because it is using a translucent shader, which is a diffuse transmission. Turning on the diffuse will add more noise because of the light being diffuse, like a real softbox. Use it for more realistic in a final render.</dd> 
+<dt>Spec : Enable // Disable lights to be seen in reflection</dt>
+
+## Materials : 
+
+### Color :
+> Example of a white panel light using a bluish <strong>projector</strong> to tint the light
+
+![Projector color exemple](https://cloud.githubusercontent.com/assets/10100090/24076477/02007cdc-0c32-11e7-8992-688b0ac7955a.jpg)
+
+<dl>
+<dt>Color icon : Click on the icon to change the base color diffuse by the <strong>projector</strong></dt>
+<dd>Use it to filter (using dark color) or tint the color emitted by your light.</dd> 
+</dl>
+
+
+
+
+
+### Texture :
+> Example of a bluish panel light using a black and white texture that will be projected
+
+![Projector material texture](https://cloud.githubusercontent.com/assets/10100090/24076462/9e9fecea-0c31-11e7-99b8-69c5ce23cbde.jpg)![Projector texture exemple](https://cloud.githubusercontent.com/assets/10100090/24076550/bf82f4b4-0c33-11e7-9f39-2fa784f15346.jpg)
