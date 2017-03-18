@@ -5,48 +5,54 @@
 ****
 Position your light based on its reflection directly on your model interactively.
 All the nodes will be created automatically, and all the options will be at your disposal in the UI panel.
+<dl>
+<dt><b>Lumiere</b> can manage :</dt>
+<ul>
+<li>Point light</li>
+<li>Sun</li>
+<li>Spot light</li>
+<li>Spot light</li>
+<li>Area light</li>
+<li>Panel / Softbox (mesh light)</li>
+</ul>
+<dd>For all this lights, the contribution of the <strong>projector</strong> will give you the ability to project a texture, diffuse or smooth your light to mimic a real softbox or obtain a particular reflection.</dd>
 
-**Lumiere** can manage :
-- Point light
-- Sun
-- Spot light
-- Area light
-- Panel / Softbox (mesh light)
-
-> For all this lights, the contribution of the **projector** will give you the ability to project a texture, diffuse or smooth your light to mimic a real softbox or obtain a particular reflection.
-
-But **Lumiere** can also manage :
-- Sky background
-- Environment background (HDRI).
-
-> Like for the lights, the background environments can be control and manage interactively using the reflection.
-
-### Create a new light : 
-
-From the list in the upper part, select the type of your light, then, click on **"New"**.
+<dt>But <b>Lumiere</b> can also manage :</dt>
+<ul>
+<li>Sky background</li>
+<li>Environment background (HDRI)</li>
+</ul>
+<dd>Like for the lights, the background environments can be control and manage interactively using the reflection.</dd>
+<dt>Create a new light : </dt>
+<dd>From the list in the upper part of the panel, select the type of your light, then, click on <strong>"New"</strong>.</dd>
+</dl>
 
 ![List of the lights](https://cloud.githubusercontent.com/assets/10100090/23961786/52057472-09ac-11e7-924d-b59b9aaaa2e9.png)
  
+<dl>
 
-> The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use **Lumiere**.
+  <dd>The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use <b>Lumiere</b>.</dd>
 
-In your interactive window, use **"CTRL + Left Click"** on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.
+  <dd>In your interactive window, use <strong>"CTRL + Left Click"</strong> on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.</dd>
 
-You are now in interactive mode. To exit from the interactive mode, use **"Right Click"** or **"Escape"**. 
+  <dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
 
-In the **Lumiere** add-on panel, you will see a new box with some standard informations :
+  <dd>In the <b><i>Lumiere</i></b> add-on panel, you will see a new box with some standard informations :</dd>
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
 
-#### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
+  <dt>Interactive mode : </dt>
 
-Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window. 
+![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
 
-**"Left mouse button"** : Align the light with the reflection or the normal of the target object (see **"N"** option).
+  <dd>Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window.</dd>
+
+  <dt>"Left mouse button"** : </dt>
+    <dd>Align the light with the reflection or the normal of the target object (see **"N"** option).</dd>
 
 ![Interactive mode](https://cloud.githubusercontent.com/assets/10100090/23964942/967d958a-09b6-11e7-9f23-82b6d18f5be0.gif)
 
-In the interactive window, you can use some modal options using this keys (can be change in the preferences) :
+    <dd>In the interactive window, you can use some modal options using this keys (can be change in the preferences) :</dd>
 
 **"CTRL + LMB"** : Create a new light.
 
@@ -142,7 +148,7 @@ The blender lamps options and the panel (mesh light) have some differences :
     <dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. </dt>     
 
   <dt>MIS : Multiple Important Sample</dt>
-    <dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the **MIS** is enable on the two lights.</dt>  
+    <dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dt>  
 
 
   <dt>Shadows : Enable // Disable lamps to cast shadow</dt>
