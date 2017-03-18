@@ -1,8 +1,17 @@
 # **Lumiere**
-
 ## Interactive Lighting add-on for Blender cycles.
 (Preview : https://www.youtube.com/watch?v=ZF3Xf5lxZOk&list=PLG2jIUa3pBt5XRYJjSi6UA5PWUitH2Rud)
 ****
+
+## Installation :
+- Click on the script "Lumiere_beta.py",
+- Click on the "RAW" button to see the script in your web browser,
+- Right Click "Save as...", to save the script with the ".py" extension on your computer (ie: "Lumiere_beta.py")
+- In the blender preferences, click on the "Add-ons" tab then on "Install from file..." to open the file browser,
+- Select the file you just have save "Lumiere_beta.py" to finish the installation.
+- A new tab "Lumiere" should appear.
+****
+
 Position your light based on its reflection directly on your model interactively.
 All the nodes will be created automatically, and all the options will be at your disposal in the UI panel.
 <dl>
