@@ -40,18 +40,18 @@
 </dl>
 
 ![List of the lights](https://cloud.githubusercontent.com/assets/10100090/23961786/52057472-09ac-11e7-924d-b59b9aaaa2e9.png)
- 
+
+> But... Where is my light ? Nothing happened !
+
 <dl>
-<dd>The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use with <b>Lumiere</b>.</dd>
+<dd>Nothing happened, because you have to tell <strong>Lumiere</strong> where to position your new light. The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use with <b>Lumiere</b>.</dd>
 <dd>In your interactive window, use <strong>"CTRL + Left Click"</strong> on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.</dd>
 <dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
 <dd>In the <b><i>Lumiere</i></b> add-on panel, you will see a new box with some standard informations :</dd>
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
 
-<dt>Interactive mode : </dt>
-
-![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
+#### Interactive mode : ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
 
 <dd>Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window.</dd>
 
@@ -71,15 +71,15 @@
 
 <li><strong>"E"</strong> : Energy of the light.</li>
 
-<li><strong>"N"</strong> : Alternate the compute angle from the **View** to the **Normal** of a face of the object(try on a plane object to see the difference).</li>
+<li><strong>"N"</strong> : Alternate the computed angle from the <strong>View</strong> to the <strong>Normal</strong> of a face of the object(try on a plane object to see the difference).</li>
 
-<li><strong>"F"</strong> : Alternate the falloff types (*Quadratic*, *Linear*, *Constant*)</li>
+<li><strong>"F"</strong> : Alternate the falloff types (<strong>Quadratic</strong>, <strong>Linear</strong>, <strong>Constant</strong>)</li>
 
-<li><strong>"R"</strong> : Rotate the light on the **Z** axis</li>
+<li><strong>"R"</strong> : Rotate the light on the <strong>Z</strong> axis</li>
 
-<li><strong>"RR"</strong> : Rotate the light on the **Y** axis</li>
+<li><strong>"RR"</strong> : Rotate the light on the <strong>Y</strong> axis</li>
 
-<li><strong>"RRR"</strong> : Rotate the light on the **X** axis</li>
+<li><strong>"RRR"</strong> : Rotate the light on the <strong>X</strong> axis</li>
 
 <li><strong>"G"</strong> : Grab the light and orbit around the target point</li>
 </ul>
