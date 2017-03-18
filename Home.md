@@ -113,7 +113,7 @@
 #### Remove light : ![Remove light](https://cloud.githubusercontent.com/assets/10100090/24017250/8203f85e-0a8f-11e7-9e6d-e6b482e0913c.jpg)
 
 <dl>
-<dd>This icon will appear only on the selected light. It will help you to remove quickly a light from the scene. You can do it using <strong>"X"</strong> or <strong>"Delete"</strong> but it can be painful because a light will be constructed with at least 2 objects : The <strong>light</strong> and an <strong>empty</strong>. And if you add a projector, you can have 4 objects : The <strong>light</strong>, an <strong>empty</strong>, the <strong>back projector</strong> and the <strong>front projector</strong>.</dd>
+<dd>This icon will appear only on the selected light. It will help you to remove quickly a light from the scene. You can do it using <strong>"X"</strong> or <strong>"Delete"</strong> but it can be painful because a light will be constructed with at least 2 objects : The <strong>light</strong> and an <strong>empty</strong>. And if you add a projector, you can have 4 objects : The <strong>light</strong>, an <strong>empty</strong>, the <strong>back projector</strong> and the <strong>front projector</strong>. Using the icon will delete everything in one click.</dd>
 </dl>
 
 
