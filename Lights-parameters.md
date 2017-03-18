@@ -40,9 +40,9 @@ The blender lamps options and the panel (mesh light) have some differences :
 <dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise.</dd>    
 
 <dt>MIS : Multiple Important Sample</dt>
-<dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dt>  
+<dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dd>  
 <dt>Shadows : Enable // Disable lamps to cast shadow</dt>
-<dd>This is only for the blender lights. </dt>   
+<dd>This is only for the blender lights. </dd>   
 <dt>Diffuse : Enable // Disable lights to diffuse light</dt>
 <dt>Specular : Enable // Disable lights to be seen in reflection</dt>
 </dl>
@@ -60,17 +60,15 @@ Because it's all about the details. For product photography, if a very harsh rim
 
 <dl>
 <dt>Color icon : Click on the icon to change the base color emitted by the light</dt>
-<dd>This is the same as the little color icon on the upper right off the box parameter.</dt> 
+<dd>This is the same as the little color icon on the upper right off the box parameter.</dd> 
 <dt>Reflector : Change the light to a reflector (no emission) </dt>
-<dd>This is only for the panel lights. </dt>
-<dd>This is use in photography for bouncing light in shadow areas. When black, can be use to block light.</dt>
+<dd>This is only for the panel lights. This is use in photography for bouncing light in shadow areas. When black, can be use to block light.</dd>
 </dl>
-
-
 
 ### Gradient : 
 
 ![Material gradient](https://cloud.githubusercontent.com/assets/10100090/24057967/acf28624-0b49-11e7-823b-7393d290781b.jpg)
+
 <dl>
 <dt>Gradient type : Apply different shapes of texture gradient</dt>
 <ul>
@@ -83,24 +81,20 @@ Because it's all about the details. For product photography, if a very harsh rim
 <li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
 <li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
 </ul>
-
-
-
 <dt>Repeat gradient : - inf --> + inf</dt>
 <dd>Repeat the texture gradient.</dd>
- 
 <dt>Color ramp widget : Apply a range of colors based on color-stops</dt>
 <dd>Add color-stops to create a range of colors which will be used in the gradient.</dd>
-
 </dl>
 
-> **Color Mode** : Selection of the color space used for interpolation.
->
-> **RGB** : Blends color by mixing each color channel and combining.
->
->  **HSV/HSL** : Blends colors by first converting to HSV or HSL, mixing, then combining again
->
-> This has the advantage of maintaining saturation between different hues, where RGB would de-saturate, this allows for a > richer gradient.
+<dl>
+<dt>Color Mode :</dt>
+<dd>Selection of the color space used for interpolation.</dd>
+<dt>RGB :</dt>
+<dd>Blends color by mixing each color channel and combining.
+<dt>HSV/HSL :</dt>
+<dd>Blends colors by first converting to HSV or HSL, mixing, then combining again. This has the advantage of maintaining saturation between different hues, where RGB would desaturate, this allows for a > richer gradient.</dd>
+</dl>
 
 <dl>
 <dt>Random : 0 --> inf</dt>
@@ -122,22 +116,22 @@ Because it's all about the details. For product photography, if a very harsh rim
 
 
 <dl>
-  <dt>Brightness :</dt>
-  <dd>Increase the overall brightness of the image.</dt> 
-  <dt>Contrast :</dt> 
-  <dd>Make brighter pixels brighter, but keeping the darker pixels dark.</dt> 
-  <dt>Gamma :</dt>
-  <dd>Apply an exponential brightness factor to the image.</dt> 
-  <dt>Hue :</dt>
-  <dd>Specifies the hue rotation of the image from 0 to 1.</dt>
-  <dt>Saturation :</dt>
-  <dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dt>
-  <dt>Value :</dt>
-  <dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dt>
-  <dt>Repeat U :</dt>
-  <dd>Repeat the texture on U.</dt>
-  <dt>Repeat V :</dt>
-  <dd>Repeat the texture on V.</dt>
+<dt>Brightness :</dt>
+<dd>Increase the overall brightness of the image.</dd> 
+<dt>Contrast :</dt> 
+<dd>Make brighter pixels brighter, but keeping the darker pixels dark.</dd> 
+<dt>Gamma :</dt>
+<dd>Apply an exponential brightness factor to the image.</dd> 
+<dt>Hue :</dt>
+<dd>Specifies the hue rotation of the image from 0 to 1.</dd>
+<dt>Saturation :</dt>
+<dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dd>
+<dt>Value :</dt>
+<dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dd>
+<dt>Repeat U :</dt>
+<dd>Repeat the texture on U.</dd>
+<dt>Repeat V :</dt>
+<dd>Repeat the texture on V.</dd>
 </dl>
 
 <dl>
