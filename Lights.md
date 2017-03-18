@@ -20,14 +20,14 @@ The blender lamps options and the panel (mesh light) have some differences :
 </ul>
 
 <dt>Roundness : 0 -> 1</dt>
-<dd>Smooth the edges of the panel light.</dd> 
+<dd>Smooth the edges of the panel light to change the shape from square to round.</dd> 
 <ul>
 <li><strong>0</strong> = Square</li>
 <li><strong>1</strong> = Round</li>
 </ul>
       
-<dt>Segments : 0 --> Inf</dt>
-<dd>Number of segments for round edges of the panel light.</dd>       
+<dt>Segments : 0 --> 100</dt>
+<dd>Number of segments to smooth the edges of the panel light.</dd>       
 
 <dt>Target : Object in the visible layer the light will always target</dt>
 <dd>This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.</dd>
