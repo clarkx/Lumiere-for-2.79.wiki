@@ -14,7 +14,7 @@
 ****
 
 ## What is Lumiere.
-<strong>Lumiere</strong> is an interactive lighting setup. But at the contrary as over add-on, <strong>Lumiere</strong> will position your light based on its reflection on your model. The interactive part mean that you will not have to deal with the nodes, they will be created automatically, and all the options will be at your disposal in the UI panel.
+<strong>Lumiere</strong> is an interactive lighting setup. But at the contrary as over add-on, <strong>Lumiere</strong> will position your light based on its reflection from where you click on your model. The interactive part mean that you will not have to deal with the nodes, they will be created automatically, and all the options will be at your disposal in the UI panel.
 <dl>
 <dt><b>Lumiere</b> can manage :</dt>
 <ul>
