@@ -167,4 +167,15 @@ Because it's all about the details. For product photography, if a very harsh rim
 <dd>Toggle a grid of light by adding a column.</dd> 
 <dt>Gap :</dt>
 <dd>If a grid of light exist, will increase or decrease the gap between the rows or the columns.</dd> 
+<dt>Scale:</dt>
+<ul>
+<li><strong>Mesh light (panel) // Area light</strong> : Scale your light on the X or Y axis.</li>
+<li><strong>Point // Sun</strong> : Soften or harden the shadow of the light.</li>
+<li><strong>Spot </strong> :</li>
+<ul>
+<li><strong>Scale X/Y</strong> : Scale the size of the cone.</li>
+<li><strong>Shadow size</strong> : Soften or harden the shadow of the light.</li>
+<li><strong>Blend</strong> : Soften the edges of the cone.</li>
+</ul>
+</ul>
 </dl>
