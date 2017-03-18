@@ -45,60 +45,69 @@ All the nodes will be created automatically, and all the options will be at your
 
 ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
 
-  <dd>Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window.</dd>
+<dd>Click on this icon to start the interactive mode, this will select your light and let you control it in the interactive window.</dd>
 
-  <dt>"Left mouse button"** : </dt>
-    <dd>Align the light with the reflection or the normal of the target object (see **"N"** option).</dd>
+<dt>"Left mouse button" : </dt>
+    <dd>Align the light with the reflection or the normal of the target object (see <strong>"N"</strong> option).</dd>
 
 ![Interactive mode](https://cloud.githubusercontent.com/assets/10100090/23964942/967d958a-09b6-11e7-9f23-82b6d18f5be0.gif)
 
-    <dd>In the interactive window, you can use some modal options using this keys (can be change in the preferences) :</dd>
 
-**"CTRL + LMB"** : Create a new light.
+<dd>In the interactive window, you can use some modal options using this keys (can be change in the preferences) :</dd>
 
-**"ALT + Mouse move"** : Range of the light from the targeted object.
 
-**"E"** : Energy of the light.
+<ul>
+<li><strong>"CTRL + LMB"</strong> : Create a new light.</li>
 
-**"N"** : Alternate the compute angle from the **View** to the **Normal** of a face of the object(try on a plane object to see the difference).
+<li><strong>"ALT + Mouse move"</strong> : Range of the light from the targeted object.</li>
 
-**"F"** : Alternate the falloff types (*Quadratic*, *Linear*, *Constant*)
+<li><strong>"E"</strong> : Energy of the light.</li>
 
-**"R"** : Rotate the light on the **Z** axis
+<li><strong>"N"</strong> : Alternate the compute angle from the **View** to the **Normal** of a face of the object(try on a plane object to see the difference).</li>
 
-**"RR"** : Rotate the light on the **Y** axis
+<li><strong>"F"</strong> : Alternate the falloff types (*Quadratic*, *Linear*, *Constant*)</li>
 
-**"RRR"** : Rotate the light on the **X** axis
+<li><strong>"R"</strong> : Rotate the light on the **Z** axis</li>
 
-**"G"** : Grab the light and orbit around the target point :
+<li><strong>"RR"</strong> : Rotate the light on the **Y** axis</li>
 
-Grid mode :
+<li><strong>"RRR"</strong> : Rotate the light on the **X** axis</li>
 
-**"↑"** : Add a row 
+<li><strong>"G"</strong> : Grab the light and orbit around the target point</li>
+</ul>
 
-**"↓"** : Remove  arow
+<dd>Grid mode :</dd>
 
-**"→"** : Add a column
+<ul>
+<li><strong>"↑"</strong> : Add a row </li>
+<li><strong>"↓"</strong> : Remove  arow</li>
+<li><strong>"→"</strong> : Add a column</li>
+<li><strong>"←"</strong> : Remove a column</li>
+</ul>
+</dl>
 
-**"←"** : Remove a column
+#### Ghost mode : ![ghost mode off](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg)
+<dl>
+<dd>Click on this icon to show only this light. The others lights will be hidden, their icon will be change like this : <img src="https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg" alt="Ghost mode on"></dd>
+<dd>Click again to make them all visible.</dd>
+</dl>
 
-#### Ghost mode : ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg)
-
-Click on this icon to show only this light. The others lights will be hidden, their icon will be change like this : ![hide by ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg)
-
-Click again to make them all visible.
 
 ![ghost mode](https://cloud.githubusercontent.com/assets/10100090/23966741/ce9105aa-09bc-11e7-99bd-6fce5ce1b8c7.gif)
 
 #### Hide light : ![visible light](https://cloud.githubusercontent.com/assets/10100090/23972455/12fd414e-09d2-11e7-93de-89800f0564fb.jpg)
 
-Click on this icon to hide the light from the scene. The icon will change : ![hide light](https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg)
-Click again on it to make the light visible.
-
+<dl>
+<dd>Click on this icon to hide the light from the scene. The icon will change : <img src="https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg" alt="Hide light"></dd>
+<dd>Click again on it to make the light visible.</dd>
+</dl>
 
 #### Remove light : ![Remove light](https://cloud.githubusercontent.com/assets/10100090/24017250/8203f85e-0a8f-11e7-9e6d-e6b482e0913c.jpg)
 
-This icon will appear only on the selected light. It will help you to remove quickly a light from the scene. You can do it using **"X"** or **"Delete"** but it can be painful because a light will be constructed with at least 2 objects : The **light** and an **empty**. And if you add a projector, you can have 4 objects : The **light**, an **empty**, the **back projector** and the **front projector**.
+<dl>
+<dd>This icon will appear only on the selected light. It will help you to remove quickly a light from the scene. You can do it using <strong>"X"</strong> or <strong>"Delete"</strong> but it can be painful because a light will be constructed with at least 2 objects : The <strong>light</strong> and an <strong>empty</strong>. And if you add a projector, you can have 4 objects : The <strong>light</strong>, an <strong>empty</strong>, the <strong>back projector</strong> and the <strong>front projector</strong>.</dd>
+</dl>
+
 
 ![Light construction](https://cloud.githubusercontent.com/assets/10100090/24018761/8b9280d8-0a95-11e7-8a6b-5a381d6b6e46.gif)
 
@@ -183,8 +192,8 @@ The blender lamps options and the panel (mesh light) have some differences :
 
 ![Material gradient](https://cloud.githubusercontent.com/assets/10100090/24057967/acf28624-0b49-11e7-823b-7393d290781b.jpg)
 <dl>
-  <dt>Gradient type : Apply different shapes of texture gradient</dt>
-  <ul>
+<dt>Gradient type : Apply different shapes of texture gradient</dt>
+<ul>
 	<li>NONE : Use the left color-stop or if the gradient is only used for random.</li>
 	<li>LINEAR : Gradient apply from left to right.</li>
 	<li>QUADRATIC : Gradient apply following the shape of the object.</li>
@@ -193,15 +202,15 @@ The blender lamps options and the panel (mesh light) have some differences :
 	<li>SPHERICAL : Gradient apply in a spherical shape.</li>
 	<li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
 	<li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
-  </ul>
+</ul>
 
 
 
-  <dt>Repeat gradient : - inf --> + inf</dt>
-    <dd>Repeat the texture gradient.</dd>
+<dt>Repeat gradient : - inf --> + inf</dt>
+<dd>Repeat the texture gradient.</dd>
  
-  <dt>Color ramp widget : Apply a range of colors based on color-stops</dt>
-    <dd>Add color-stops to create a range of colors which will be used in the gradient.</dd>
+<dt>Color ramp widget : Apply a range of colors based on color-stops</dt>
+<dd>Add color-stops to create a range of colors which will be used in the gradient.</dd>
 
 </dl>
 
@@ -214,9 +223,8 @@ The blender lamps options and the panel (mesh light) have some differences :
 > This has the advantage of maintaining saturation between different hues, where RGB would de-saturate, this allows for a > richer gradient.
 
 <dl>
-
-  <dt>Random : 0 --> inf</dt>
-    <dd>When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
+<dt>Random : 0 --> inf</dt>
+<dd>When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
 </dl>
 
 ![Random example](https://cloud.githubusercontent.com/assets/10100090/24062529/3f64edf0-0b5c-11e7-8189-af25b18f2e94.gif)
@@ -226,12 +234,10 @@ The blender lamps options and the panel (mesh light) have some differences :
 ![Material texture](https://cloud.githubusercontent.com/assets/10100090/24063924/1211f2b6-0b62-11e7-9f13-76afdca0a3ef.jpg)
 
 <dl>
-  <dt>Texture filename : Open a texture using the folder icon</dt>
-    <dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dt>
-
-  <dt>Texture options :</dt>
-    <dd>Extend the image texture options.</dt> 
-
+<dt>Texture filename : Open a texture using the folder icon</dt>
+<dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dt>
+<dt>Texture options :</dt>
+<dd>Extend the image texture options.</dt> 
 </dl>
 
 
@@ -249,23 +255,20 @@ The blender lamps options and the panel (mesh light) have some differences :
   <dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dt>
   <dt>Value :</dt>
   <dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dt>
-  <dt>Repeat U* :</dt>
+  <dt>Repeat U :</dt>
   <dd>Repeat the texture on U.</dt>
   <dt>Repeat V :</dt>
   <dd>Repeat the texture on V.</dt>
 </dl>
 
-#### Use random : Extend and apply the random options
-When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
+<dl>
+<dt>Use random : Extend and apply the random options</dt>
+<dd>When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
 
 <dl>
-  <dt>Use random : Extend and apply the random options</dt>
-  <dd>When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
-
-<dl>
-  <dt>blending modes</dt>
-  <dd>Methods for blending two colors together</dd>
-  <dd><p class="last">See <a class="reference external" href="https://docs.gimp.org/en/gimp-concepts-layer-modes.html">Blend Modes</a> on GIMP docs for more informations.</p></dd>
+<dt>blending modes</dt>
+<dd>Methods for blending two colors together</dd>
+<dd><p class="last">See <a class="reference external" href="https://docs.gimp.org/en/gimp-concepts-layer-modes.html">Blend Modes</a> on GIMP docs for more informations.</p></dd>
 </dl>
 
 </dl>
