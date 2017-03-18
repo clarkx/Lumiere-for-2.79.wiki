@@ -33,25 +33,23 @@
 <li>Environment background (HDRI)</li>
 </ul>
 <dd>Like for the lights, the background environments can be control and manage interactively using the reflection.</dd>
-<dt>Create a new light : </dt>
-<dd>From the list in the upper part of the panel, select the type of your light, then, click on <strong>"New"</strong>.</dd>
+
+## Create your first light :
+<dl>
+<dd>From the list in the upper part of the panel, select the type of the light you want to add in your scene, then click on <strong>"New"</strong>.</dd>
 </dl>
 
 ![List of the lights](https://cloud.githubusercontent.com/assets/10100090/23961786/52057472-09ac-11e7-924d-b59b9aaaa2e9.png)
  
 <dl>
-
-  <dd>The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use <b>Lumiere</b>.</dd>
-
-  <dd>In your interactive window, use <strong>"CTRL + Left Click"</strong> on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.</dd>
-
-  <dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
-
-  <dd>In the <b><i>Lumiere</i></b> add-on panel, you will see a new box with some standard informations :</dd>
+<dd>The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use with <b>Lumiere</b>.</dd>
+<dd>In your interactive window, use <strong>"CTRL + Left Click"</strong> on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.</dd>
+<dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
+<dd>In the <b><i>Lumiere</i></b> add-on panel, you will see a new box with some standard informations :</dd>
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
 
-  <dt>Interactive mode : </dt>
+<dt>Interactive mode : </dt>
 
 ![interactive_mode](https://cloud.githubusercontent.com/assets/10100090/12847889/c100eac0-cc16-11e5-8b45-62334a23d06f.png) 
 
