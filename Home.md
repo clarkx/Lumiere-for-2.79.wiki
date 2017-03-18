@@ -171,6 +171,10 @@ The blender lamps options and the panel (mesh light) have some differences :
 
 
 ## Material :
+The material section is relative to the color emitted by your light. It can be a simple plain color, an image texture or a complex gradient. 
+> Why bother ?
+
+Because it's all about the details. For product photography, if a very harsh rim light can be used to detach an object from a black background, a key light need to be soften, so the reflection will not look like a strip, but a graduated soft-light.
 
 ### Color : 
 
@@ -241,7 +245,6 @@ The blender lamps options and the panel (mesh light) have some differences :
 </dl>
 
 
-
 <dl>
   <dt>Brightness :</dt>
   <dd>Increase the overall brightness of the image.</dt> 
@@ -270,5 +273,6 @@ The blender lamps options and the panel (mesh light) have some differences :
 <dd>Methods for blending two colors together</dd>
 <dd><p class="last">See <a class="reference external" href="https://docs.gimp.org/en/gimp-concepts-layer-modes.html">Blend Modes</a> on GIMP docs for more informations.</p></dd>
 </dl>
-
 </dl>
+
+## Transforms:
