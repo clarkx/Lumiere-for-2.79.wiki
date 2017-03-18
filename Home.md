@@ -109,41 +109,51 @@ The blender lamps options and the panel (mesh light) have some differences :
 | Blender lights | Mesh ligh |
 |----------------|-----------|
 |![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg) |  ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
+<dl>
+  <dt>Reflection : View / Normal</dt>
+    <dd>Compute the light position from the angle view or the normal of the object.</dt> 
+      <ul>
+        <li>View   : The light will be positioned from the angle of the screen 3dView and the target face of the object.</li>
+        <li>Normal : The light will be positioned in parralel to the normal of the face of the targeted object.</li>
+      </ul>
 
-#### Reflection : View / Normal
+  <dt>Roundness : 0 -> 1</dt>
+    <dd>Smooth the edges of the projector / softbox.</dt> 
+      <ul>
+        <li>0 = Square</li>
+        <li>1 = Round</li>
+      </ul>
+      
+  <dt>Segments : 0 --> Inf</dt>
+    <dd>Number of segments for round edges of the panel.</dt>       
 
-Compute the light position from the angle view or the normal of the object.
-- View   : The light will be positioned from the angle of the screen 3dView and the target face of the object.
-- Normal : The light will be positioned in parralel to the normal of the face of the targeted object.
+  <dt>Target : Object in the visible layer the light will always target</dt>
+    <dd>This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.</dt>  
+    
 
-#### Roundness : 0 -> 1
-Smooth the edges of the projector / softbox.
-- 0 = Square
-- 1 = Round
+  <dt>Falloff : Define how light intensity decreases over distance</dt>
+      <ul>
+        <li>Quadratic: leave strength unmodified if smooth is 0.0 and corresponds to reality.</li>
+        <li>Linear   : distance to the light have a slower decrease in intensity.</li>
+        <li>Constant : distance to the light have no influence on its intensity.</li>
+      </ul>
+      
+  <dt>Smooth : 0.0 --> no smoothing // higher values smooth more.</dt>
+    <dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. </dt>     
 
-#### Segments : 0 --> Inf
-Number of segments for round edges of the panel.
+  <dt>MIS : Multiple Important Sample</dt>
+    <dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the **MIS** is enable on the two lights.</dt>  
 
-#### Target : Object in the visible layer the light will always target
-This is useful if you have many objects which can obstruct your view. For example,  if you want to target an object behind the front object, like the background, select the background as your target. This way, the front object will be ignore by this light when you will use the interactive mode.
 
-#### Falloff : Define how light intensity decreases over distance
-- Quadratic: leave strength unmodified if smooth is 0.0 and corresponds to reality.
-- Linear   : distance to the light have a slower decrease in intensity.
-- Constant : distance to the light have no influence on its intensity.
+  <dt>Shadows : Enable // Disable lamps to cast shadow</dt>
+    <dd>This is only for the blender lights. </dt>   
 
-#### Smooth : 0.0 --> no smoothing // higher values smooth more.
-Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise. 
+  <dt>Diffuse : Enable // Disable lights to diffuse light</dt>
 
-#### MIS : Multiple Important Sample
-This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the **MIS** is enable on the two lights.
+  <dt>Specular : Enable // Disable lights to be seen in reflection</dt>
 
-#### Shadows : Enable // Disable lamps to cast shadow
-This is only for the blender lights. 
+</dl>
 
-#### Diffuse : Enable // Disable lights to diffuse light
-
-#### Specular : Enable // Disable lights to be seen in reflection
 
 ## Material :
 
@@ -151,33 +161,43 @@ This is only for the blender lights.
 
 ![Material color](https://cloud.githubusercontent.com/assets/10100090/24057607/3679b108-0b48-11e7-8589-8a727a933847.jpg)
 
-#### Color icon : Click on the icon to change the base color emitted by the light
-This is the same as the little color icon on the upper right off the box parameter.
 
-#### Reflector : Change the light to a reflector (no emission) 
-This is only for the panel lights. 
+<dl>
+  <dt>Color icon : Click on the icon to change the base color emitted by the light</dt>
+    <dd>This is the same as the little color icon on the upper right off the box parameter.</dt> 
 
-This is use in photography for bouncing light in shadow areas. When black, can be use to block light.
+  <dt>Reflector : Change the light to a reflector (no emission) </dt>
+    <dd>This is only for the panel lights. </dt>
+    <dd>This is use in photography for bouncing light in shadow areas. When black, can be use to block light.</dt>
+</dl>
+
+
 
 ### Gradient : 
 
 ![Material gradient](https://cloud.githubusercontent.com/assets/10100090/24057967/acf28624-0b49-11e7-823b-7393d290781b.jpg)
+<dl>
+  <dt>Gradient type : Apply different shapes of texture gradient</dt>
+  <ul>
+	<li>NONE : Use the left color-stop or if the gradient is only used for random.</li>
+	<li>LINEAR : Gradient apply from left to right.</li>
+	<li>QUADRATIC : Gradient apply following the shape of the object.</li>
+	<li>EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.</li>
+	<li>DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.</li>
+	<li>SPHERICAL : Gradient apply in a spherical shape.</li>
+	<li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
+	<li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
+  </ul>
 
-#### Gradient type : Apply different shapes of texture gradient
-- NONE : Use the left color-stop or if the gradient is only used for random.
-- LINEAR : Gradient apply from left to right.
-- QUADRATIC : Gradient apply following the shape of the object.
-- EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.
-- DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.
-- SPHERICAL : Gradient apply in a spherical shape.
-- QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.
-- RADIAL : Gradient apply in a radial shape (360°) counterclockwise.
 
-#### Repeat gradient : - inf --> + inf
-Repeat the texture gradient. 
 
-#### Color ramp widget : Apply a range of colors based on color-stops
-Add color-stops to create a range of colors which will be used in the gradient.
+  <dt>Repeat gradient : - inf --> + inf</dt>
+    <dd>Repeat the texture gradient.</dd>
+ 
+  <dt>Color ramp widget : Apply a range of colors based on color-stops</dt>
+    <dd>Add color-stops to create a range of colors which will be used in the gradient.</dd>
+
+</dl>
 
 > **Color Mode** : Selection of the color space used for interpolation.
 >
@@ -187,8 +207,11 @@ Add color-stops to create a range of colors which will be used in the gradient.
 >
 > This has the advantage of maintaining saturation between different hues, where RGB would de-saturate, this allows for a > richer gradient.
 
-#### Random : 0 --> inf
-When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
+<dl>
+
+  <dt>Random : 0 --> inf</dt>
+    <dd>When using lights in grid form, this will allow you to add some randomness for each light. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
+</dl>
 
 ![Random example](https://cloud.githubusercontent.com/assets/10100090/24062529/3f64edf0-0b5c-11e7-8189-af25b18f2e94.gif)
 
@@ -196,10 +219,16 @@ When using lights in grid form, this will allow you to add some randomness for e
 
 ![Material texture](https://cloud.githubusercontent.com/assets/10100090/24063924/1211f2b6-0b62-11e7-9f13-76afdca0a3ef.jpg)
 
-#### Texture filename : Open a texture using the folder icon
-Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.
+<dl>
+  <dt>Texture filename : Open a texture using the folder icon</dt>
+    <dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dt>
 
-#### Texture options : Extend the image texture options 
+  <dt>Texture options :</dt>
+    <dd>Extend the image texture options.</dt> 
+
+</dl>
+
+
 
 <dl>
   <dt>Brightness :</dt>
@@ -222,7 +251,15 @@ Use an image texture to emit light, think about a TV screen. Can be useful with 
 
 #### Use random : Extend and apply the random options
 When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.
+
+<dl>
+  <dt>Use random : Extend and apply the random options</dt>
+  <dd>When using lights in grid form, this will allow you to add some randomness for each light using the Color ramp widget from the gradient option. 0 will only use the left color-stop. The more random you add, the more the color will be like the last color-stop.</dt> 
+
 <dl>
   <dt>blending modes</dt>
   <dd>Methods for blending two colors together</dd>
   <dd><p class="last">See <a class="reference external" href="https://docs.gimp.org/en/gimp-concepts-layer-modes.html">Blend Modes</a> on GIMP docs for more informations.</p></dd>
+</dl>
+
+</dl>
