@@ -5,7 +5,7 @@ In the light items list, make sure to select the projector :
 
 ## Definition: 
 What's a <strong>projector</strong> in <strong>Lumiere</strong> ?
-A <strong>projector</strong> can diffuse the light (like softbox), transform a light (like light filter), enclose a light (like pinpoint) or project a texture (like a projector).The <strong>projector</strong> can be convenient by default in your reflection where it can give a nice softbox form.
+A <strong>projector</strong> can diffuse the light (like softbox), tint a light (like light filter), enclose a light (like pinpoint) or project a texture (like a projector).The <strong>projector</strong> can be convenient by default in your reflection where it can give a nice softbox form.
 
 In Blender, a <strong>projector</strong> is just a new mesh in front of your light or that will surround your light if closed. It will be link to your light and follow its position, rotation and scale. You can not control it. You control only the light it is link to. But you can transform it using many options.
 
@@ -60,4 +60,33 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 <dd>Repeat the texture on V.</dd>
 <dt>Reset :</dt>
 <dd>Initialize the options to their default value.</dd>
+</dl>
+
+### Gradient :
+
+<dl>
+<dt>Gradient type : Apply different shapes of texture gradient</dt>
+<ul>
+<li>NONE : Use the left color-stop or if the gradient is only used for random.</li>
+<li>LINEAR : Gradient apply from left to right.</li>
+<li>QUADRATIC : Gradient apply following the shape of the object.</li>
+<li>EASING : Gradient apply following the shape of the object as QUADRATIC but much faster.</li>
+<li>DIAGONAL : Gradient apply from top-left to bottom-right in diagonal, following the overall shape.</li>
+<li>SPHERICAL : Gradient apply in a spherical shape.</li>
+<li>QUADRATIC_SPHERE : Gradient apply in a spherical shape smoother than SPHERICAL.</li>
+<li>RADIAL : Gradient apply in a radial shape (360°) counterclockwise.</li>
+</ul>
+<dt>Repeat gradient : - inf --> + inf</dt>
+<dd>Repeat the texture gradient.</dd>
+<dt>Color ramp widget : Apply a range of colors based on color-stops</dt>
+<dd>Add color-stops to create a range of colors which will be used in the gradient.</dd>
+</dl>
+
+<dl>
+<dt>Color Mode :</dt>
+<dd>Selection of the color space used for interpolation.</dd>
+<dt>RGB :</dt>
+<dd>Blends color by mixing each color channel and combining.
+<dt>HSV/HSL :</dt>
+<dd>Blends colors by first converting to HSV or HSL, mixing, then combining again. This has the advantage of maintaining saturation between different hues, where RGB would desaturate, this allows for a > richer gradient.</dd>
 </dl>
