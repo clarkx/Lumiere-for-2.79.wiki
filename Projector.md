@@ -28,9 +28,9 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 ## Materials : 
 
 ### Color :
-> Example of a white panel light using a bluish <strong>projector</strong> to tint the light
 
-![Projector color exemple](https://cloud.githubusercontent.com/assets/10100090/24076477/02007cdc-0c32-11e7-8992-688b0ac7955a.jpg)
+![Projector color exemple](https://cloud.githubusercontent.com/assets/10100090/24076477/02007cdc-0c32-11e7-8992-688b0ac7955a.jpg)<br>
+<sub>Example of a white panel light using a bluish <strong>projector</strong> to tint the light</sub>
 
 <dl>
 <dt>Color icon : Click on the icon to change the base color diffuse by the <strong>projector</strong></dt>
@@ -39,6 +39,25 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 
 
 ### Texture :
-> Example of a bluish panel light using a black and white seamless tiling texture that will be projected
 
-![Projector material texture](https://cloud.githubusercontent.com/assets/10100090/24076462/9e9fecea-0c31-11e7-99b8-69c5ce23cbde.jpg)![Projector texture exemple](https://cloud.githubusercontent.com/assets/10100090/24076550/bf82f4b4-0c33-11e7-9f39-2fa784f15346.jpg)
+![Projector material texture](https://cloud.githubusercontent.com/assets/10100090/24076462/9e9fecea-0c31-11e7-99b8-69c5ce23cbde.jpg)![Projector texture exemple](https://cloud.githubusercontent.com/assets/10100090/24076550/bf82f4b4-0c33-11e7-9f39-2fa784f15346.jpg)<br>
+<sub>Example of a bluish panel light using a black and white seamless tiling texture that will be projected</sub>
+
+<dl>
+<dt>Saturation :</dt>
+<dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dd>
+<dt>Gamma :</dt>
+<dd>Apply an exponential brightness factor to the image.</dd> 
+<dt>Brightness :</dt>
+<dd>Increase the overall brightness of the image.</dd> 
+<dt>Contrast :</dt> 
+<dd>Make brighter pixels brighter, but keeping the darker pixels dark.</dd> 
+<dt>Invert :</dt>
+<dd>Invert the colors, producing a negative.</dd>
+<dt>Repeat U :</dt>
+<dd>Repeat the texture on U.</dd>
+<dt>Repeat V :</dt>
+<dd>Repeat the texture on V.</dd>
+<dt>Reset :</dt>
+<dd>Initialize the options to their default value.</dd>
+</dl>
