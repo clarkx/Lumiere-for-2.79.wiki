@@ -135,6 +135,8 @@ Because it's all about the details. For product photography, if a very harsh rim
 <dd>Repeat the texture on U.</dd>
 <dt>Repeat V :</dt>
 <dd>Repeat the texture on V.</dd>
+<dt>Reset :</dt>
+<dd>Initialize the options to their default value.</dd>
 </dl>
 
 <dl>
