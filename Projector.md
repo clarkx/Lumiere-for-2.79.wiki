@@ -62,6 +62,11 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 <dd>Initialize the options to their default value.</dd>
 </dl>
 
+#### Exemple :
+
+|Texture material on projector|Render result|
+|-----|-----|
+|![Projector texture material](https://cloud.githubusercontent.com/assets/10100090/24080219/ad0b3b90-0c9a-11e7-81e0-2f096dcb0f45.jpg)|![Render result](https://cloud.githubusercontent.com/assets/10100090/24080225/d58699f2-0c9a-11e7-8cf1-087dd3a81c02.jpg)|
 ### Gradient :
 
 <dl>
@@ -89,4 +94,17 @@ In Blender, a <strong>projector</strong> is just a new mesh in front of your lig
 <dd>Blends color by mixing each color channel and combining.
 <dt>HSV/HSL :</dt>
 <dd>Blends colors by first converting to HSV or HSL, mixing, then combining again. This has the advantage of maintaining saturation between different hues, where RGB would desaturate, this allows for a > richer gradient.</dd>
+</dl>
+
+## Transform : 
+
+<dl>
+<dt>Close projector : Add a mesh that will surround the light to close the <strong>projector</strong></dt>
+<dd>This can be useful to constrain the light in a certain shape and in only one direction</dd>
+<dt>Scale X / Y: </dt>
+<dd>Scale the <strong>projector</strong> on the X axis (height) or Y axis (width). The scale can't be smaller than the scale of your light if using a panel light. Use the <strong>taper</strong> parameter is this case.</dd>
+<dt>Range : </dt>
+<dd>Increase or decrease the distant of the <strong>projector</strong> from your light.</dd>
+<dt>Taper : </dt>
+<dd>Widen or narrow the front of the <strong>projector</strong>.</dd>
 </dl>
