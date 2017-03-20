@@ -16,7 +16,7 @@ The blender lamps options and the panel (mesh light) have some differences :
 <dd>Compute the light position from the angle view or the normal of the object.</dd> 
 <ul>
 <li><strong>View</strong>   : The light will be positioned from the angle of the screen 3dView and the target face of the object.</li>
-<li><strong>Normal</strong> : The light will be positioned in parralel to the normal of the face of the targeted object.</li>
+<li><strong>Normal</strong> : The light will be positioned in parallel to the normal of the face of the targeted object.</li>
 </ul>
 
 <dt>Roundness : 0 -> 1</dt>
@@ -115,7 +115,7 @@ Because it's all about the details. For product photography, if a very harsh rim
 <dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value.</dd>
 <dt>Texture options :</dt>
 <dd>Extend the image texture options.</dd> 
-</dl>
+
 
 
 <dl>
@@ -128,7 +128,7 @@ Because it's all about the details. For product photography, if a very harsh rim
 <dt>Hue :</dt>
 <dd>Specifies the hue rotation of the image from 0 to 1.</dd>
 <dt>Saturation :</dt>
-<dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater 1.0 increases saturation.</dd>
+<dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater than 1.0 increases saturation.</dd>
 <dt>Value :</dt>
 <dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dd>
 <dt>Repeat U :</dt>
