@@ -18,7 +18,7 @@ You can find many free <b>HDR</b> image. For example :
 If an <b>HDR</b> image is recommended, you can use any image in any format known by Blender, but the quality of the lighting will be much lower.
 </p>
 
-# Lights parameters:
+# Environment parameters:
 
 ## Options :
 
@@ -39,6 +39,8 @@ The material section is relative to the distribution of the colors or images you
 |----------------|-----------|
 |![Environment colors](https://cloud.githubusercontent.com/assets/10100090/24115161/cb2cb816-0da2-11e7-8208-29858167fc6c.jpg)|![Environment images](https://cloud.githubusercontent.com/assets/10100090/24115160/cb0e03d0-0da2-11e7-8b0d-989f634ec2ae.jpg)
 
+### Environment : 
+
 <p>
 The environment is the color or image that will be use for the lighting. By default, it is used in the background and the reflections, but you can unlock that and use another color or image for background and reflection.
 </p>
@@ -46,10 +48,37 @@ The environment is the color or image that will be use for the lighting. By defa
 ![Environment for background and reflection](https://cloud.githubusercontent.com/assets/10100090/24113540/6c023a6e-0d9d-11e7-9f2f-cca30c80be60.gif)
 
 <dl>
-<dt>Environment : </dt>
+<dt>Align to pixel : Image only</dt>
+<dd>Allow you to select a pixel and to use it as the target in your interactive mode to rotate the image (environment or background). For example, use it on the sun pixel of your image to quickly align the light source </dd>
+
+![Environment interactive](https://cloud.githubusercontent.com/assets/10100090/24122164/1c72fdda-0dbb-11e7-9fdd-c82b1b5dde3b.gif)
+
+<dl>
+<dt>Image / Color : </dt>
 <dd>Color or image (<b>HDR</b> is recommended) that will be used for lighting your scene.</dd>
-<dt>Hdri for background : </dt>
-<dd>Enable this button to specify if you want to use this color or image as background and/or reflection. Disable if you want to use another color or image for background and/or reflection.</dd>
-<dt>Background : </dt>
-<dd>Color or image (<b>HDR</b> is recommended) that will be used for lighting your scene.</dd>
+<dt>Rotation : -360° --> 360°</dt>
+<dd>Rotate your image on Z axis and 360°. Will be update automatically when using the interactive mode.</dd>
+<dt>Texture options : </dt>
+<dd>Extend the image texture options.</dt>
+
+<dl>
+<dt>Brightness :</dt>
+<dd>Increase the overall brightness of the image.</dd> 
+<dt>Contrast :</dt> 
+<dd>Make brighter pixels brighter, but keeping the darker pixels dark.</dd> 
+<dt>Gamma :</dt>
+<dd>Apply an exponential brightness factor to the image.</dd> 
+<dt>Hue :</dt>
+<dd>Specifies the hue rotation of the image from 0 to 1.</dd>
+<dt>Saturation :</dt>
+<dd>A saturation of 0 removes hues from the image, resulting in a grayscale image. A shift greater than 1.0 increases saturation.</dd>
+<dt>Value :</dt>
+<dd>Value is the overall brightness of the image. Increasing values shift an image darker/lighter.</dd>
 </dl>
+
+<dt>Hdri for background : </dt>
+<dd>Enable this option to specify if you want to use this color or image as background and/or reflection. Disable if you want to use another color or image for background and/or reflection.</dd>
+<dt>Background for reflection: </dt>
+<dd>Enable this option if you want to use the the background image or color for your reflection.</dd>
+</dl>
+
