@@ -8,6 +8,7 @@ An <strong>environment background</strong> is a world environment that give you 
 <p>
 You can find many free <b>HDR</b> image. For example : 
 
+- [cloud.blender.org](https://cloud.blender.org/p/hdri) (need subscription)
 - [www.hdrlabs.com](http://www.hdrlabs.com/sibl/archive.html)
 - [www.openfootage.net](http://www.openfootage.net/hdri-panorama/) (check the low-res)
 - [hdrmaps.com](http://hdrmaps.com/freebies?price=-)
