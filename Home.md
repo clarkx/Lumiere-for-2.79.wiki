@@ -1,4 +1,4 @@
-# **Lumiere**
+# <strong><b>_Lumiere_</b></strong>
 ## Interactive Lighting add-on for Blender cycles.
 (Preview : https://www.youtube.com/watch?v=ZF3Xf5lxZOk&list=PLG2jIUa3pBt5XRYJjSi6UA5PWUitH2Rud)
 ****
@@ -13,8 +13,8 @@
 - A new tab "Lumiere" should appear.
 ****
 
-## What is Lumiere.
-<strong>Lumiere</strong> is an interactive lighting setup. But at the contrary as over add-on, <strong>Lumiere</strong> will position your light based on its reflection from where you click on your model. The interactive part mean that you will not have to deal with the nodes, they will be created automatically, and all the options will be at your disposal in the UI panel.
+## What is <strong><b>_Lumiere_</b></strong>.
+<strong><b>_Lumiere_</b></strong> is an interactive lighting setup. But at the contrary as over add-on, <strong><b>_Lumiere_</b></strong> will position your light based on its reflection from where you click on your model. The interactive part mean that you will not have to deal with the nodes, they will be created automatically, and all the options will be at your disposal in the UI panel.
 <dl>
 <dt><b>Lumiere</b> can manage :</dt>
 <ul>
@@ -44,10 +44,10 @@
 > But... Where is my light ? Nothing happened !
 
 <dl>
-<dd>Nothing happened, because you have to tell <strong>Lumiere</strong> where to position your new light. The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use with <b>Lumiere</b>.</dd>
+<dd>Nothing happened, because you have to tell <strong><b><i>Lumiere</i></b></strong> where to position your new light. The 3DView corresponding to your panel will be framed in red (default color of the HUD : can be change in the preferences). This mean that this 3DView will be your interactive window to use with <strong><b><i>Lumiere</i></b></strong>.</dd>
 <dd>In your interactive window, use <strong>"CTRL + Left Click"</strong> on a object to add your light. Your light will be created and positioned automatically based on the reflection from your 3DView angle and the targeted object. The light will be automatically parented to the targeted object.</dd>
 <dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
-<dd>In the <b><i>Lumiere</i></b> add-on panel, you will see a new box with some standard informations :</dd>
+<dd>In the <strong><b><i>Lumiere</i></b></strong> add-on panel, you will see a new box with some standard informations :</dd>
 
 ![](https://cloud.githubusercontent.com/assets/10100090/23963835/d6e949ec-09b2-11e7-9035-d2b2b984bfae.png)
 
@@ -96,8 +96,7 @@
 
 #### Ghost mode : ![ghost mode off](https://cloud.githubusercontent.com/assets/10100090/23966958/7fea532e-09bd-11e7-85b3-c78a35ba10bd.jpg)
 <dl>
-<dd>Click on this icon to show only this light. The others lights will be hidden, their icon will be change like this : <img src="https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg" alt="Ghost mode on"></dd>
-<dd>Click again to make them all visible.</dd>
+<dd>Click on this icon to show only this light. The others lights will be hidden, their icon will be change like this : <img src="https://cloud.githubusercontent.com/assets/10100090/23966959/7ffd2f58-09bd-11e7-85ac-5744ea4440b9.jpg" alt="Ghost mode on">. Click again to make them all visible.</dd>
 </dl>
 
 
@@ -106,8 +105,7 @@
 #### Hide light : ![visible light](https://cloud.githubusercontent.com/assets/10100090/23972455/12fd414e-09d2-11e7-93de-89800f0564fb.jpg)
 
 <dl>
-<dd>Click on this icon to hide the light from the scene. The icon will change : <img src="https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg" alt="Hide light"></dd>
-<dd>Click again on it to make the light visible.</dd>
+<dd>Click on this icon to hide the light from the scene. The icon will change : <img src="https://cloud.githubusercontent.com/assets/10100090/23972457/15443eee-09d2-11e7-8747-c75c113bf6ac.jpg" alt="Hide light">. Click again on it to make the light visible.</dd>
 </dl>
 
 #### Remove light : ![Remove light](https://cloud.githubusercontent.com/assets/10100090/24017250/8203f85e-0a8f-11e7-9e6d-e6b482e0913c.jpg)
