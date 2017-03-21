@@ -40,7 +40,7 @@ The material section is relative to the distribution of the colors or images you
 |----------------|-----------|
 |![Environment colors](https://cloud.githubusercontent.com/assets/10100090/24115161/cb2cb816-0da2-11e7-8208-29858167fc6c.jpg)|![Environment images](https://cloud.githubusercontent.com/assets/10100090/24115160/cb0e03d0-0da2-11e7-8b0d-989f634ec2ae.jpg)
 
-### Environment : 
+### Environment // Background : 
 
 <p>
 The environment is the color or image that will be use for the lighting. By default, it is used in the background and the reflections, but you can unlock that and use another color or image for background and reflection.
@@ -57,9 +57,13 @@ The environment is the color or image that will be use for the lighting. By defa
 
 <dl>
 <dt>Image / Color : </dt>
-<dd>Color or image (<b>HDR</b> is recommended) that will be used for lighting your scene.</dd>
+<dd>Color or image (<b>HDR</b> is recommended) that will be used for lighting your scene. The <strong>background</strong> will not contribute to the lighting, it is recommended to use a format with less impact on memory.</dd>
 <dt>Rotation : -360° --> 360°</dt>
 <dd>Rotate your image on Z axis and 360°. Will be update automatically when using the interactive mode.</dd>
+<dt>Lock rotation : <img src="https://cloud.githubusercontent.com/assets/10100090/24169567/568815c8-0e7e-11e7-886f-95def084a013.jpg" alt="Lock icon">  </dt>
+
+<dd>Lock the rotation of the <strong>environment</strong> or <strong>background</strong> on each other. Useful when the two images are aligned, you only need to rotate one, the second will follow the rotation.</dd>
+
 <dt>Texture options : </dt>
 <dd>Extend the image texture options.</dt>
 
@@ -79,15 +83,10 @@ The environment is the color or image that will be use for the lighting. By defa
 </dl>
 
 <dt>Projection type : </dt>
-<dd>Type of the projection of your environment image <strong>Equirectangular</strong> or <strong>Mirror Ball</strong>.</dd>
+<dd>Type of the projection of your environment image <strong>Equirectangular</strong> (rectangular) or <strong>Mirror Ball</strong> (spherical).</dd>
 <dt>Reset :</dt>
 <dd>Initialize the options to their default value.</dd>
 <dt>Hdri for background : </dt>
 <dd>Enable this option to specify if you want to use this color or image as background and/or reflection. Disable if you want to use another color or image for background and/or reflection.</dd>
 
-### Background : 
-
-<dt>Background for reflection: </dt>
-<dd>Enable this option if you want to use the the background image or color for your reflection.</dd>
-</dl>
 
