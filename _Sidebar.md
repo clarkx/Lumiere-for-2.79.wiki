@@ -1,0 +1,1 @@
+[Options](https://github.com/clarkx/Lumiere/wiki/I.-Lights#options-)
