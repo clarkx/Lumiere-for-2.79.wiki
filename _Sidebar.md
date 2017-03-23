@@ -1,6 +1,1 @@
-* [Options](https://github.com/clarkx/Lumiere/wiki/I.-Lights#options-)
-* [Material](https://github.com/clarkx/Lumiere/wiki/I.-Lights#material-)
-  * [Color](https://github.com/clarkx/Lumiere/wiki/I.-Lights#color-)
-  * [Gradient](https://github.com/clarkx/Lumiere/wiki/I.-Lights#gradient-)
-  * [Texture](https://github.com/clarkx/Lumiere/wiki/I.-Lights#texture-)
-* [Transform](https://github.com/clarkx/Lumiere/wiki/I.-Lights#transforms)
+ 
