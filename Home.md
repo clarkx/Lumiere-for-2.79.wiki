@@ -1,6 +1,6 @@
 # <strong><b>_Lumiere_</b></strong>
 ## Interactive Lighting add-on for Blender cycles.
-(Preview : https://www.youtube.com/watch?v=ZF3Xf5lxZOk&list=PLG2jIUa3pBt5XRYJjSi6UA5PWUitH2Rud)
+(Preview : https://www.youtube.com/watch?v=5ghYd69iDTg&list=PLG2jIUa3pBt5jJSWgvmnN8Pi8k2PB2BzV)
 ****
 
 ## Installation :
