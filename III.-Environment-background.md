@@ -90,3 +90,10 @@ The environment is the color or image that will be use for the lighting. By defa
 <dd>Enable this option to specify if you want to use this color or image as background and/or reflection. Disable if you want to use another color or image for background and/or reflection.</dd>
 
 
+## Transform:
+<p>
+The transform section let you change the widget by a real Sun light. This is very convenient when the image lighting is not producing enough light for sharp shadows or to add another diffuse color light source like a bluish sky.
+</p>
+
+![Environment transform option](https://cloud.githubusercontent.com/assets/10100090/24329904/870fedea-1213-11e7-8cdc-bef43c8dc718.jpg)
+
