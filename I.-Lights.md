@@ -1,7 +1,7 @@
 # Lights parameters:
 In the light items list, make sure to select the light : 
 
-![Light items](https://cloud.githubusercontent.com/assets/10100090/24074762/53b7c242-0c0f-11e7-9310-9c12fde71d9a.gif)
+![light_parameters](https://user-images.githubusercontent.com/10100090/28250077-a13131f6-6a61-11e7-937e-2a5e09b5b5ed.gif)
 
 ## Options :
 
@@ -9,8 +9,7 @@ The blender lamps options and the panel (mesh light) have some differences :
 
 | Blender lights | Mesh ligh |
 |----------------|-----------|
-|![blender lamps options](https://cloud.githubusercontent.com/assets/10100090/24053710/315d7cee-0b3a-11e7-858e-6a8e908561e4.jpg) |  ![mesh light options](https://cloud.githubusercontent.com/assets/10100090/24053704/2f15f43e-0b3a-11e7-8863-2ffb947e8382.jpg)
-
+|![blender lamps options](https://user-images.githubusercontent.com/10100090/28250100-f4ace348-6a61-11e7-8b9f-e5d0ad247e61.jpg) |  ![mesh light options](https://user-images.githubusercontent.com/10100090/28249936-6c592c2e-6a5f-11e7-896d-509bba3cc82f.jpg) |
 <dl>
 <dt>Reflection : View / Normal</dt>
 <dd>Compute the light position from the angle view or the normal of the object.</dd> 
@@ -184,3 +183,15 @@ Because it's all about the details. For product photography, if a very harsh rim
 </ul>
 </ul>
 </dl>
+
+## Export :
+The export option give you the ability to save all your lights in a file named <strong><b>lumiere_dictionary.json</b></strong> (JavaScript Object Notation format). You can export individual light or all the lights within a group.
+This file will be in in the addons directory of blender :
+
+\Users\YourUserName\AppData\Roaming\Blender Foundation\Blender\2.78\scripts\addons\
+
+To export a light, just click on the export icon:
+
+![export_a_light_options1](https://user-images.githubusercontent.com/10100090/28250277-b004f0d4-6a64-11e7-8ebc-9c0106ba2f0a.png)
+
+You can give a short description of your light, that will be display in the import panel.
