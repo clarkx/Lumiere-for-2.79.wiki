@@ -18,6 +18,9 @@ The blender lamps options and the panel (mesh light) have some differences :
 <li><strong>Normal</strong> : The light will be positioned in parallel to the normal of the face of the targeted object.</li>
 </ul>
 
+<dt>Invert : </dt>
+<dd>Invert the position of the light. Useful to put the light in the back of an object.</dd> 
+
 <dt>Roundness : 0 --> 1</dt>
 <dd>Smooth the edges of the <strong>panel light</strong> to change the shape from square to round.</dd> 
 <ul>
@@ -195,3 +198,23 @@ To export a light, just click on the export icon:
 ![export_a_light_options1](https://user-images.githubusercontent.com/10100090/28250277-b004f0d4-6a64-11e7-8ebc-9c0106ba2f0a.png)
 
 You can give a short description of your light, that will be display in the import panel.
+
+## Groups:
+
+![blender_2017-07-16_22-23-34](https://user-images.githubusercontent.com/10100090/28251046-7577a694-6a75-11e7-9d3b-4e2b9af558b5.jpg)
+
+Gather your lights into one or multiple groups, give you the ability to export/import quickly several lights in one time.
+
+![create_new_group](https://user-images.githubusercontent.com/10100090/28250969-3e7c3d36-6a74-11e7-8467-cdd5ecaf4039.png)
+![export_a_light_options2](https://user-images.githubusercontent.com/10100090/28251027-08725634-6a75-11e7-9518-34483f857bca.png)
+
+<dl>
+<dt>Create : </dt>
+<dd>Create a new group. Only option if there is no group in the scene.</dd>  
+
+<dt>Add : </dt>
+<dd>Add your light to an existing group. Use the list to select your group, then click on <strong>Add to</strong> button.</dd>  
+
+<dt>Remove : </dt>
+<dd>Remove the light from this group.</dd>
+</dl>
